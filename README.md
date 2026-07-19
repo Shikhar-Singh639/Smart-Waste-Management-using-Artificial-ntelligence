@@ -1,1 +1,1 @@
-# Smart-Waste-Management-using-Artificial-ntelligence
+# Smart-Waste-Management-using-Artificial-intelligence
